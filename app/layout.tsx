@@ -13,9 +13,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "InternScout — Data Analyst Internship Finder",
+  title: "Internship Finder — Search Internships Across Every Field",
   description:
-    "Generate targeted internship searches and extract clean company lists from job-search results.",
+    "Generate targeted internship searches for any field and extract clean company lists from job-search results.",
+  other: {
+    "codex-preview": "development",
+  },
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",

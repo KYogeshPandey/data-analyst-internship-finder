@@ -1,19 +1,19 @@
-# InternScout — Data Analyst Internship Finder
+# Internship Finder
 
-InternScout is a responsive Boolean search generator and company-name extractor built for students and freshers looking for data analyst internships.
+Internship Finder is a responsive Boolean search generator and company-name extractor for students and freshers searching internships across any field.
 
 **Live demo:** [data-analyst-internship-finder.yogeshhpandey2004.chatgpt.site](https://data-analyst-internship-finder.yogeshhpandey2004.chatgpt.site)
 
 ## Features
 
-- Generate targeted Boolean searches for Google, LinkedIn Jobs and startup ATS platforms.
-- Filter by role, skill, location, work mode, company type and posting freshness.
-- Search startup career pages hosted on Lever, Greenhouse and Ashby.
-- Extract company names from pasted job-search text.
-- Clean and deduplicate extracted company names in the browser.
-- Copy a CSV-compatible company list.
-- Open a direct career search for every extracted company.
-- Responsive layout for desktop and mobile.
+- Search software, data, marketing, finance, HR, design, operations, cybersecurity, content and custom internship roles.
+- Add custom roles and skills for any career field.
+- Filter by location, work mode, company type and posting freshness.
+- Generate targeted Google, LinkedIn Jobs and startup ATS searches.
+- Extract, clean and deduplicate company names from pasted search-result text.
+- Copy a CSV-compatible company list and open direct company career searches.
+- Responsive design for desktop and mobile.
+- No login or API key required.
 
 ## Tech stack
 
@@ -21,20 +21,19 @@ InternScout is a responsive Boolean search generator and company-name extractor 
 - React 19
 - TypeScript
 - Tailwind CSS 4 and custom CSS
-- Vite
 
 ## Run locally
 
 ### Prerequisites
 
-- Node.js 20.9 or newer
+- Node.js 22.13 or newer
 - npm
 
 ### Installation
 
 ```bash
-git clone https://github.com/KYogeshPandey/data-analyst-internship-finder.git
-cd data-analyst-internship-finder
+git clone https://github.com/KYogeshPandey/internship-finder.git
+cd internship-finder
 npm install
 npm run dev
 ```
@@ -48,18 +47,16 @@ npm run build
 npm run start
 ```
 
-No API key or environment variable is required.
-
 ## How it works
 
-1. The selected roles and filters are converted into Boolean search expressions.
+1. Selected roles, skills and filters are converted into Boolean search expressions.
 2. Search buttons open live results on Google, LinkedIn or startup career platforms.
-3. The user pastes visible search-result text into the extractor.
+3. The user pastes visible result text into the company extractor.
 4. Client-side pattern matching cleans and deduplicates likely company names.
 
 ## Important limitation
 
-InternScout does **not** scrape Google or LinkedIn and does not maintain a live jobs database. It generates search URLs and processes text supplied by the user. Always verify that a role is active on the company's official careers page before applying.
+Internship Finder does **not** scrape Google or LinkedIn and does not maintain a live jobs database. It generates search URLs and processes user-supplied text. Always verify openings on official company career pages.
 
 ## Project structure
 
@@ -75,7 +72,7 @@ next.config.ts      Next.js configuration
 
 ## Suggested GitHub topics
 
-`data-analyst` `internship-finder` `job-search` `boolean-search` `nextjs` `react` `typescript` `portfolio-project`
+`internship-finder` `job-search` `boolean-search` `students` `freshers` `nextjs` `react` `typescript` `portfolio-project`
 
 ## License
 
